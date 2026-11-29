@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.0.125](https://github.com/boomshankerx/proxmox-truenas/compare/v1.0.124...v1.0.125) (2026-11-29)
+
+
+### Bug Fixes
+
+* Increase maximum API version to 17 ([73625a1](https://github.com/boomshankerx/proxmox-truenas/commit/73625a1d1cc61cf2c1e0d9718abaa94b9ec40ea6))
+
 ## [1.0.124](https://github.com/boomshankerx/proxmox-truenas/compare/v1.0.123...v1.0.124) (2026-11-08)
 
 
