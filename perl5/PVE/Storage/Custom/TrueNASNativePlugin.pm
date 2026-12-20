@@ -424,7 +424,7 @@ sub volume_rollback_is_possible {
             $found = 1;
         }
         elsif ($found) {
-            push $blockers->@*, $snapshot;
+            push $blockers->@*, $snapshot->{snapshot_name};
         }
     }
 
