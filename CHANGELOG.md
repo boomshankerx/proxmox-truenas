@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.0.127](https://github.com/boomshankerx/proxmox-truenas/compare/v1.0.126...v1.0.127) (2026-12-20)
+
+
+### Bug Fixes
+
+* Sort snapshots by creation transaction group in volume rollback checks ([7b94eb3](https://github.com/boomshankerx/proxmox-truenas/commit/7b94eb30c8470aaeaaae49e9a933556ac0acdacf))
+
 ## [1.0.126](https://github.com/boomshankerx/proxmox-truenas/compare/v1.0.125...v1.0.126) (2026-12-20)
 
 
