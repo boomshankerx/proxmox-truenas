@@ -430,11 +430,12 @@ sub volume_rollback_is_possible {
 
     my $volid = "${storeid}:${volname}";
 
-    die "can't rollback, snapshot '$snap' does not exist on '$volid'\n"
-      if !$found;
+    die "Can't rollback, snapshot '$snap' does not exist on '$volid'\n"
+        if !$found;
 
-    die "can't rollback, '$snap' is not most recent snapshot on '$volid'\n"
-      if scalar( $blockers->@* ) > 0;
+    die "Can't rollback, '$snap' is not most recent snapshot on '$volid', blocked by: "
+    . join( ', ', $blockers->@* ) . "\n"
+        if $blockers->@*;
 
     _log("Rollback to snapshot '$snap' is possible for '$volid'");
 
