@@ -419,7 +419,7 @@ sub volume_rollback_is_possible {
 
     my $found;
     $blockers //= [];    # not guaranteed to be set by caller
-    for my $snapshot (@$result) {
+    for my $snapshot ( sort { $a->{createtxg} <=> $b->{createtxg} } @$result ) {
         if ( $snapshot->{snapshot_name} eq $snap ) {
             $found = 1;
         }
