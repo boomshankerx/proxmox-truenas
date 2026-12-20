@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.0.126](https://github.com/boomshankerx/proxmox-truenas/compare/v1.0.125...v1.0.126) (2026-12-20)
+
+
+### Bug Fixes
+
+* Fix snapshot rollback blocker = $snapshot-&gt;{snapshot_name} ([aaaefbd](https://github.com/boomshankerx/proxmox-truenas/commit/aaaefbdc873b084f21972d827d6f0dc758db72ff))
+* Improve error messages in volume rollback checks ([b990c1b](https://github.com/boomshankerx/proxmox-truenas/commit/b990c1b70df8f6a334962ff98466ab8630975f45))
+
 ## [1.0.125](https://github.com/boomshankerx/proxmox-truenas/compare/v1.0.124...v1.0.125) (2026-11-29)
 
 
